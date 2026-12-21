@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LEXUS Gaming AI</string>
+    <string name="lexus_accessibility_description">Optional LEXUS assistive navigation integration.</string>
+</resources>
